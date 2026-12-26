@@ -6,7 +6,7 @@ This page provides tutorials for using the thompson package to solve multi-armed
 Basic Usage
 ============
 
-The input for ``thompson`` is a ``pd.DataFrame`` with rows as samples and columns as features (arms). 
+The input for ``thompson`` is a ``pd.DataFrame`` with rows as trials and columns as arms. Values should be 0 or 1, and context features are not supported. 
 For demonstration purposes, we will load a dataset with **ads**, containing 10000 samples and 10 ads.
 
 .. code:: python
