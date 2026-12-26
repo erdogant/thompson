@@ -139,9 +139,9 @@ def thompson(df, verbose='info'):
     Parameters
     ----------
     df : pd.DataFrame
-        Contains samples[rows] x features[columns]. Each row represents a trial,
+        Contains trials[rows] x arms[columns]. Each row represents a trial,
         and each column represents an arm of the bandit. Values should be 0 or 1,
-        where 1 indicates a successful trial.
+        where 1 indicates a successful trial. Context features are not supported.
     verbose : str or int, optional
         Set the verbose messages using string or integer values:
         * [0, 60, None, 'silent', 'off', 'no']: No message
@@ -218,9 +218,9 @@ def UCB_random(df, verbose='info'):
     Parameters
     ----------
     df : pd.DataFrame
-        Contains samples[rows] x features[columns]. Each row represents a trial,
+        Contains trials[rows] x arms[columns]. Each row represents a trial,
         and each column represents an arm of the bandit. Values should be 0 or 1,
-        where 1 indicates a successful trial.
+        where 1 indicates a successful trial. Context features are not supported.
     verbose : str or int, optional
         Set the verbose messages using string or integer values:
         * [0, 60, None, 'silent', 'off', 'no']: No message
@@ -284,9 +284,9 @@ def UCB(df, verbose='info'):
     Parameters
     ----------
     df : pd.DataFrame
-        Contains samples[rows] x features[columns]. Each row represents a trial,
+        Contains trials[rows] x arms[columns]. Each row represents a trial,
         and each column represents an arm of the bandit. Values should be 0 or 1,
-        where 1 indicates a successful trial.
+        where 1 indicates a successful trial. Context features are not supported.
     verbose : str or int, optional
         Set the verbose messages using string or integer values:
         * [0, 60, None, 'silent', 'off', 'no']: No message
