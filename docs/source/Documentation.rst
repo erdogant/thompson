@@ -7,15 +7,15 @@ API Reference
 ===============
 
 The complete API reference documentation is available at:
-`API Documentation <https://erdogant.github.io/thompson/pages/html/thompson.thompson.html>`_
+`API Documentation <https://erdogant.github.io/thompson/thompson.thompson.html>`_
 
 Tutorials and Examples
 ========================
 
 For detailed tutorials and examples, please visit:
-`Tutorials <https://erdogant.github.io/thompson/pages/html/Tutorials.html>`_
+`Tutorials <https://erdogant.github.io/thompson/Tutorials.html>`_
 
-`Examples <https://erdogant.github.io/thompson/pages/html/Examples.html>`_
+`Examples <https://erdogant.github.io/thompson/Examples.html>`_
 
 Medium Blog
 ============

@@ -15,10 +15,10 @@
 [![Downloads](https://pepy.tech/badge/thompson/month)](https://pepy.tech/project/thompson/)
 [![Downloads](https://pepy.tech/badge/thompson)](https://pepy.tech/project/thompson)
 [![Docs](https://img.shields.io/badge/Sphinx-Docs-Green)](https://erdogant.github.io/thompson/)
-[![Medium](https://img.shields.io/badge/Medium-Blog-black)](https://erdogant.github.io/thompson/pages/html/Documentation.html#medium-blog)
+[![Medium](https://img.shields.io/badge/Medium-Blog-black)](https://erdogant.github.io/thompson/Documentation.html#medium-blog)
 ![GitHub repo size](https://img.shields.io/github/repo-size/erdogant/thompson)
-[![Donate](https://img.shields.io/badge/Support%20this%20project-grey.svg?logo=github%20sponsors)](https://erdogant.github.io/thompson/pages/html/Documentation.html#)
-[![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://erdogant.github.io/thompson/pages/html/Documentation.html#colab-notebook)
+[![Donate](https://img.shields.io/badge/Support%20this%20project-grey.svg?logo=github%20sponsors)](https://erdogant.github.io/thompson/Documentation.html#)
+[![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://erdogant.github.io/thompson/Documentation.html#colab-notebook)
 
 ``Thompson`` is Python package to evaluate the multi-armed bandit problem. In addition to thompson, Upper Confidence Bound (UCB) algorithm, and randomized results are also implemented.
 The thompson package implements three algorithms for solving the multi-armed bandit problem. Navigate to [API documentations](https://erdogant.github.io/thompson/) for more detailed information. **⭐️ Star it if you like it ⭐️**
@@ -28,7 +28,7 @@ The thompson package implements three algorithms for solving the multi-armed ban
 ---
 
 ### Resources and Links
-- **Blog Posts:** [Medium](https://erdogant.github.io/thompson/pages/html/Documentation.html#medium-blog-posts)
+- **Blog Posts:** [Medium](https://erdogant.github.io/thompson/Documentation.html#medium-blog)
 - **Documentation:** [Website](https://erdogant.github.io/thompson)
 - **Bug Reports and Feature Requests:** [GitHub Issues](https://github.com/erdogant/thompson/issues)
 
@@ -90,23 +90,23 @@ On the [documentation pages](https://erdogant.github.io/thompson/) you can find 
 
 ### Examples
 #
-* [Example: Compute multi-armed bandit using Thompson](https://erdogant.github.io/thompson/pages/html/Examples.html#)
+* [Example: Compute multi-armed bandit using Thompson](https://erdogant.github.io/thompson/Examples.html#)
 <p align="left">
-  <a href="https://erdogant.github.io/thompson/pages/html/Examples.html#">
+  <a href="https://erdogant.github.io/thompson/Examples.html#">
     <img src="https://github.com/erdogant/thompson/blob/master/docs/figs/fig_thompson.png" width="900" />
   </a>
 </p>
 
-* [Example: Compute multi-armed bandit using UCB-Upper confidence Bound](https://erdogant.github.io/thompson/pages/html/Examples.html#ucb-upper-confidence-bound)
+* [Example: Compute multi-armed bandit using UCB-Upper confidence Bound](https://erdogant.github.io/thompson/Examples.html#upper-confidence-bound-ucb-example)
 <p align="left">
-  <a href="https://erdogant.github.io/thompson/pages/html/Examples.html#ucb-upper-confidence-bound">
+  <a href="https://erdogant.github.io/thompson/Examples.html#upper-confidence-bound-ucb-example">
     <img src="https://github.com/erdogant/thompson/blob/master/docs/figs/fig_ucb.png" width="900" />
   </a>
 </p>
 
-* [Example: Compute multi-armed bandit using randomized data](https://erdogant.github.io/thompson/pages/html/Examples.html#randomized-data)
+* [Example: Compute multi-armed bandit using randomized data](https://erdogant.github.io/thompson/Examples.html#randomized-sampling-example)
 <p align="left">
-  <a href="https://erdogant.github.io/thompson/pages/html/Examples.html#randomized-data">
+  <a href="https://erdogant.github.io/thompson/Examples.html#randomized-sampling-example">
     <img src="https://github.com/erdogant/thompson/blob/master/docs/figs/fig_ucb_random.png" width="900" />
   </a>
 </p>
