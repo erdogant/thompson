@@ -8,15 +8,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Installation &mdash; thompson thompson documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=e0179649" />
 
   
+    <link rel="shortcut icon" href="_static/logo_icon.png"/>
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="_static/documentation_options.js?v=241f8684"></script>
-      <script src="_static/doctools.js?v=9bcbadda"></script>
-      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
@@ -55,6 +56,7 @@
 <li class="toctree-l1"><a class="reference internal" href="#pypi-installation">Pypi Installation</a></li>
 <li class="toctree-l1"><a class="reference internal" href="#github-installation">Github Installation</a></li>
 <li class="toctree-l1"><a class="reference internal" href="#development-installation">Development Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="#install-skills">Install SKILLS</a></li>
 <li class="toctree-l1"><a class="reference internal" href="#uninstalling">Uninstalling</a></li>
 <li class="toctree-l1"><a class="reference internal" href="#verifying-installation">Verifying Installation</a></li>
 </ul>
@@ -69,6 +71,7 @@
 <p class="caption" role="heading"><span class="caption-text">Documentation</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="Documentation.html">Sponsor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Documentation.html#id1">Sponsor</a></li>
 <li class="toctree-l1"><a class="reference internal" href="Documentation.html#api-reference">API Reference</a></li>
 <li class="toctree-l1"><a class="reference internal" href="Documentation.html#tutorials-and-examples">Tutorials and Examples</a></li>
 <li class="toctree-l1"><a class="reference internal" href="Documentation.html#medium-blog">Medium Blog</a></li>
@@ -153,6 +156,21 @@
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>-e<span class="w"> </span>.
 </pre></div>
 </div>
+</section>
+<section id="install-skills">
+<h1>Install SKILLS<a class="headerlink" href="#install-skills" title="Link to this heading"></a></h1>
+<p>The simplest way to install skills in your working directory is:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="go">thompson install skill</span>
+</pre></div>
+</div>
+<p>Change the harness with the -harness argument:
+Default: claude but opencode agents or any other name is allowed.</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span>
+</pre></div>
+</div>
+<p>thompson install skill –harness opencode
+thompson install skill –harness opencode –global
+thompson install skill –global</p>
 </section>
 <section id="uninstalling">
 <h1>Uninstalling<a class="headerlink" href="#uninstalling" title="Link to this heading"></a></h1>

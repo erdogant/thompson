@@ -1,6 +1,11 @@
 thompson's documentation!
 ==============================
 
+.. image:: ../figs/logo.svg
+   :alt: thompson logo
+   :width: 500
+   :align: center
+
 |python| |pypi| |docs| |stars| |LOC| |downloads_month| |downloads_total| |license| |forks| |open issues| |project status| |colab| |DOI| |repo-size| |donate|
 
 ``thompson`` is a Python package that implements three algorithms for solving the multi-armed bandit problem:
@@ -16,7 +21,7 @@ The multi-armed bandit problem is a classic reinforcement learning problem that 
 -----------------------------------
 
 .. note::
-	**Your ❤️ is important to keep maintaining this package.** You can `support <https://erdogant.github.io/thompson/pages/html/Documentation.html>`_ in various ways, have a look at the `sponsor page <https://erdogant.github.io/thompson/pages/html/Documentation.html>`_.
+	**Your ❤️ is important to keep maintaining this package.** You can `support <https://erdogant.github.io/thompson/Documentation.html>`_ in various ways, have a look at the `sponsor page <https://erdogant.github.io/thompson/Documentation.html>`_.
 	Report bugs, issues and feature extensions at `github <https://github.com/erdogant/thompson/>`_ page.
 
 	.. code-block:: console
@@ -124,15 +129,15 @@ Indices and tables
 
 .. |medium| image:: https://img.shields.io/badge/Medium-Blog-green.svg
     :alt: Medium Blog
-    :target: https://erdogant.github.io/thompson/pages/html/Documentation.html#medium-blog
+    :target: https://erdogant.github.io/thompson/Documentation.html#medium-blog
 
 .. |donate| image:: https://img.shields.io/badge/Support%20this%20project-grey.svg?logo=github%20sponsors
     :alt: donate
-    :target: https://erdogant.github.io/thompson/pages/html/Documentation.html#
+    :target: https://erdogant.github.io/thompson/Documentation.html#
 
 .. |colab| image:: https://colab.research.google.com/assets/colab-badge.svg
     :alt: Colab example
-    :target: https://erdogant.github.io/thompson/pages/html/Documentation.html#colab-notebook
+    :target: https://erdogant.github.io/thompson/Documentation.html#colab-notebook
 
 .. |DOI| image:: https://zenodo.org/badge/231458137.svg
     :alt: Cite
