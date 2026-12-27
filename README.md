@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://erdogant.github.io/thompson/">
+    <img src="https://raw.githubusercontent.com/erdogant/thompson/master/docs/figs/logo.png" alt="thompson logo" width="500" />
+  </a>
+</p>
+
 # Multi-armed bandit
 
 [![Python](https://img.shields.io/pypi/pyversions/thompson)](https://img.shields.io/pypi/pyversions/thompson)

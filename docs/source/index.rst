@@ -1,6 +1,11 @@
 thompson's documentation!
 ==============================
 
+.. image:: ../figs/logo.svg
+   :alt: thompson logo
+   :width: 500
+   :align: center
+
 |python| |pypi| |docs| |stars| |LOC| |downloads_month| |downloads_total| |license| |forks| |open issues| |project status| |colab| |DOI| |repo-size| |donate|
 
 ``thompson`` is a Python package that implements three algorithms for solving the multi-armed bandit problem:
