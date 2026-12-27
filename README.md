@@ -1,10 +1,9 @@
+<div align=center>
 <p align="center">
   <a href="https://erdogant.github.io/thompson/">
     <img src="https://raw.githubusercontent.com/erdogant/thompson/master/docs/figs/logo.png" alt="thompson logo" width="500" />
   </a>
 </p>
-
-# Multi-armed bandit
 
 [![Python](https://img.shields.io/pypi/pyversions/thompson)](https://img.shields.io/pypi/pyversions/thompson)
 [![PyPI Version](https://img.shields.io/pypi/v/thompson)](https://pypi.org/project/thompson/)
@@ -21,14 +20,10 @@
 [![Donate](https://img.shields.io/badge/Support%20this%20project-grey.svg?logo=github%20sponsors)](https://erdogant.github.io/thompson/pages/html/Documentation.html#)
 [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://erdogant.github.io/thompson/pages/html/Documentation.html#colab-notebook)
 
-### 
-
-<div>
-
 ``Thompson`` is Python package to evaluate the multi-armed bandit problem. In addition to thompson, Upper Confidence Bound (UCB) algorithm, and randomized results are also implemented.
 The thompson package implements three algorithms for solving the multi-armed bandit problem. Navigate to [API documentations](https://erdogant.github.io/thompson/) for more detailed information. **⭐️ Star it if you like it ⭐️**
-</div>
 
+</div>
 
 ---
 
